@@ -31,7 +31,7 @@
 从 Git 安装（仓库已提交构建好的 `dist/`，无需再构建）：
 
 ```sh
-agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-aerospace-quality#v1.1.4
+agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-aerospace-quality#v1.1.5
 ```
 
 或使用 .tgz：

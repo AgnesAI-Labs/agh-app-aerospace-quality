@@ -40,7 +40,7 @@ demo script and [DOMAIN-NOTES.md](DOMAIN-NOTES.md) for standards references and 
 From Git (the built `dist/` is committed, so no build step is needed):
 
 ```sh
-agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-aerospace-quality#v1.1.4
+agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-aerospace-quality#v1.1.5
 ```
 
 Or from a tarball:

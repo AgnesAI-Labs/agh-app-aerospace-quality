@@ -1,6 +1,6 @@
 {
   "name": "@agnes-showcase/aerospace-quality",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
@@ -16,6 +16,7 @@
     "agnes-harness"
   ],
   "engines": {
+    "agh": ">=0.1.0 <0.2.0",
     "node": ">=24.10"
   },
   "exports": "./dist/index.js",
